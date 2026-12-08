@@ -1,4 +1,4 @@
-**Estructuras de datos compuestas: lineales y no lineales**
+**Estructuras de datos compuestas: lineales y no lineales** 🧠☁️🛰️
 
 **LINEALES** 
 
