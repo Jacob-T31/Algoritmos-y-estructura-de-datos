@@ -1,4 +1,4 @@
-**Estructuras de control**
+**Estructuras de control** 🖱️⚡🧩
 
 **IF(SI)**: Se utiliza para evaluar una condición y ejecutar un bloque de código si esta se cumple.
 
