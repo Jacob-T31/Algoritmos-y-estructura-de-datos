@@ -1,4 +1,4 @@
-**Métodos de ordenamiento y búsqueda**
+**Métodos de ordenamiento y búsqueda** ⚙️🤖🌐
 
 **ALGORITMOS DE ORDENAMIENTO**
 
