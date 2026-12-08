@@ -1,4 +1,4 @@
-**Programación de bajo y alto nivel** 
+**Programación de bajo y alto nivel** 💻👨‍💻🐍
 
 Los lenguajes de bajo nivel se comunican directamente con el hardware de la computadora.
 
