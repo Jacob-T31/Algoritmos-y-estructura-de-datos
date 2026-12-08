@@ -1,4 +1,4 @@
-Dentro de este repositorio se encuentran varios códigos que pertenecen al curso de "Algoritmos y estructura de datos", divido en 4 unidades.
+Dentro de este repositorio se encuentran varios códigos que pertenecen al curso de "Algoritmos y estructura de datos", divido en 4 unidades.📖 ✏️
 
 * **Unidad 1**: Programación de bajo y alto nivel.
 * **Unidad 2**: Estructuras de control.
